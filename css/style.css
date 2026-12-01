@@ -23,13 +23,19 @@
 /* -----These define the structure and layout of key page elements----- */
 
 @import url('partials/footer.css');
-
 @import url('partials/hero.css');
+@import url('partials/section-overview.css');
+@import url('partials/section-features.css');
+@import url('partials/section-calltoaction.css');
+@import url('partials/section-whowehelp.css');
+@import url('partials/section-testimony.css');
+
 
 /* UI STYLES (Buttons, Menu, Cards, etc.) */
 /* -----These define the appearance and behavior of user interface components----- */
 
 @import url('partials/ui-buttons.css');
+@import url('partials/marquee.css');
 
 /* UNIQUE STYLES (Extras, Flavor, Animation, etc.) */
 /* -----These add unique touches and personality to the project----- */

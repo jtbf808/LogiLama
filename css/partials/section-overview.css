@@ -1,0 +1,46 @@
+.overview {
+
+    position: relative;
+
+
+
+    &::before {
+        content: "";
+        position: absolute;
+        top: 40%;
+        left: -25%;
+        aspect-ratio: 1 / 1;
+        width: 100%;
+        background-color: white;
+        border-radius: 100%;
+        z-index: -1;
+
+    }
+
+
+    h2 {
+        font-size: 32px;
+        font-weight: 600px;
+    }
+
+    p {
+        font-size: 20px;
+        font-weight: 300;
+    }
+
+    h3 {
+        padding-bottom: var(--unit-extrasmall);
+        font-size: 20px;
+        font-weight: 600;
+    }
+
+    li {
+        font-weight: 300;
+        font-size: 20px;
+    }
+
+
+
+
+
+}

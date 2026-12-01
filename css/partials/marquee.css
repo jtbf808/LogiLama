@@ -1,0 +1,53 @@
+.wwh {
+    overflow: clip;
+
+
+    .marquee-boxes {
+        overflow: clip;
+        position: relative;
+        width: 99vw;
+    }
+
+    .marquee-track {
+        padding-block: calc(var(--unit-small) / 2);
+
+
+
+
+        /* SET SPEED */
+        --marquee-speed: 15s;
+        /* SET DIRECTION TO FORWARDS OR REVERSE */
+        --marquee-direction: reverse;
+        display: flex;
+        padding-inline-end: var(--unit-small, 1em);
+        gap: var(--unit-small, 1em);
+        width: max-content;
+        animation: marquee-animate-boxes var(--marquee-speed, 10s) linear infinite var(--marquee-direction, forwards);
+
+    }
+
+    .marquee-card {
+        min-width: 350px;
+        min-height: 350px;
+        background-color: white;
+        border-radius: var(--border-radius);
+        /* box-shadow: 0 0 20px 0 rgb(0 0 0 / .1); */
+
+        display: grid;
+        place-items: center;
+
+
+
+    }
+
+
+
+
+
+}
+
+@keyframes marquee-animate-boxes {
+    to {
+        transform: translateX(-50%);
+    }
+}

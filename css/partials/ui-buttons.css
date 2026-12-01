@@ -13,6 +13,7 @@
     justify-content: center;
     align-items: center;
     font-weight: 700;
+    font-size: 16px;
 
     &.alt {
         background-color: #4941C0;
@@ -29,5 +30,63 @@
         place-items: center;
 
     }
+
+}
+
+
+.hero-button {
+
+    /* display: inline-block; */
+    color: #7A5BD0;
+    background-color: none;
+    padding-block: var(--unit-extrasmall, .5em);
+    padding-inline: var(--unit-small, 1em);
+    margin-bottom: var(--unit-large, 1em);
+    text-decoration: none;
+    background: none;
+    border: none;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 300;
+    font-size: 20px;
+
+
+    &:hover {
+
+        background-color: var(--link-hover-color, #000000);
+        color: #fff;
+        border-color: var(--link-hover-color, #000000);
+        place-items: center;
+
+    }
+
+}
+
+
+.button-cta {
+
+    /* display: inline-block; */
+    color: #fff;
+    background-color: var(--link-color, #000000);
+    padding-block: var(--unit-extrasmall, .5em);
+    padding-inline: var(--unit-small, 1em);
+    border-radius: 70px;
+    text-decoration: none;
+    width: 996px;
+    height: 98px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    font-size: 40px;
+
+    &.alt {
+        background-color: #4941C0;
+        color: var(--link-color, #000000);
+        border-color: var(--link-color, #000000);
+        place-items: center;
+    }
+
 
 }

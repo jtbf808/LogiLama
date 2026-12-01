@@ -1,0 +1,18 @@
+.testimony {
+
+
+    h2 {
+        text-align: center;
+        padding-bottom: var(--unit-xlarge, 4em);
+    }
+
+
+    .testimony-image {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: var(--unit-xlarge, 4em);
+    }
+
+
+}

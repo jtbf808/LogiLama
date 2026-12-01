@@ -1,8 +1,13 @@
 /* GLOBAL VARIABLES */
 :root {
 
+
+    /* Premitives */
+    --color-purple-light: #C9BAFF;
+
+
     /* MAIN UI COLORS */
-    --body-background: #ffffff;
+    --body-background: var(--color-purple-light);
     --body-text-color: #222;
 
 
@@ -11,7 +16,7 @@
 
 
     /* LINK HOVER (COLORS) */
-    --link-hover-color: #655fb6;
+    --link-hover-color: #C9BAFF;
 
 
     /* TYPOGRAPHY */
@@ -31,11 +36,17 @@
     --site-header-text-color: #000;
     --site-header-block-padding: var(--unit-medium);
 
-    --site-footer-background-color: #C9BAFF;
+    --site-footer-background-color: var(--color-purple-light);
     --site-footer-text-color: #000;
 
-    --sitenav-drawer-menu-background-color: #ccffff;
+    --sitenav-drawer-menu-background-color: var(--color-purple-light);
     --sitenav-drawer-menu-text-color: #000;
+
+
+
+    /* BOARDER RADIUS VARIABLE */
+
+    --border-radius: 40px;
 
 
 }
