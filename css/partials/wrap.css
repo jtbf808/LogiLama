@@ -1,0 +1,21 @@
+.wrap {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: auto;
+    /* aspect-ratio: 1600/420; */
+    z-index: 2;
+    display: block;
+    pointer-events: none
+}
+
+.wrap .fill {
+    fill: #C9BAFF;
+}
+
+.wrap text {
+    font-size: 2em;
+    /* font-size: clamp(1rem, 10vw, 3rem); */
+    fill: black;
+}
