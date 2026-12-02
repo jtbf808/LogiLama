@@ -4,6 +4,14 @@
 
     h2 {
         text-align: center;
-        padding-bottom: var(--unit-xlarge, 4em);
+        padding-bottom: none;
     }
+
+    p {
+        margin: none;
+    }
+
+
+
+
 }

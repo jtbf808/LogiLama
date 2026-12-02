@@ -66,20 +66,19 @@
 
 .button-cta {
 
-    /* display: inline-block; */
+    display: inline-block;
     color: #fff;
     background-color: var(--link-color, #000000);
-    padding-block: var(--unit-extrasmall, .5em);
-    padding-inline: var(--unit-small, 1em);
+    padding-block: .7em .8em;
+    padding-inline: var(--unit-xlarge, 1em);
     border-radius: 70px;
     text-decoration: none;
-    width: 996px;
-    height: 98px;
-    display: inline-flex;
-    justify-content: center;
-    align-items: center;
+    /* width: 300px; */
     font-weight: 700;
-    font-size: 40px;
+    font-size: 30px;
+    margin-top: var(--unit-large, 1em);
+    margin-inline: auto;
+    line-height: 1;
 
     &.alt {
         background-color: #4941C0;

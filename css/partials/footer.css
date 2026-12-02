@@ -75,3 +75,21 @@
 .change-logo-color span {
     color: #4941C0;
 }
+
+
+ul {
+    padding: 0;
+}
+
+li {
+    list-style: none;
+    display: inline-block;
+    padding-right: 25px;
+    padding-top: 20px;
+
+    a {
+        text-decoration: none;
+        color: var(--site-footer-text-color, black);
+    }
+
+}

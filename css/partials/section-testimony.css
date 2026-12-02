@@ -4,6 +4,7 @@
     h2 {
         text-align: center;
         padding-bottom: var(--unit-xlarge, 4em);
+        padding-top: var(--unit-xlarge, 4em);
     }
 
 
@@ -12,6 +13,9 @@
         justify-content: center;
         align-items: center;
         margin-bottom: var(--unit-xlarge, 4em);
+        margin: auto;
+        width: 80%;
+        padding-bottom: var(--unit-xlarge, 4em);
     }
 
 
