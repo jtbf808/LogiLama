@@ -15,7 +15,7 @@
 
 
         /* SET SPEED */
-        --marquee-speed: 15s;
+        --marquee-speed: 45s;
         /* SET DIRECTION TO FORWARDS OR REVERSE */
         --marquee-direction: reverse;
         display: flex;
@@ -35,6 +35,77 @@
 
         display: grid;
         place-items: center;
+        overflow: clip;
+
+
+
+
+
+        blockquote {
+            margin: 0;
+            padding: 3em;
+            max-width: 450px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+
+
+            cite {
+                font-size: 1.5rem;
+                font-weight: 700;
+            }
+
+            div {
+                font-size: .5rem;
+                font-weight: 400;
+                display: block;
+
+            }
+
+
+
+
+
+
+            &::before,
+            &::after {
+                content: "";
+                width: 50px;
+                height: 50px;
+                position: absolute;
+                background-image: url("../../media/smart-qoute.svg");
+                background-size: contain;
+                background-repeat: no-repeat;
+
+            }
+
+
+            &::before {
+                top: 30px;
+                left: 30px;
+                rotate: 180deg;
+
+
+            }
+
+            &::after {
+                bottom: 30px;
+                right: 30px;
+
+            }
+
+
+
+
+
+        }
+
+
+
+
 
 
 
