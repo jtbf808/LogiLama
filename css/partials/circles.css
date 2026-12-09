@@ -1,23 +1,4 @@
-/* body {
-    overflow-x: clip;
-} */
-
-/* HERO CIRCLE */
-
-.hero-circle {
-    position: absolute;
-    width: 160vw;
-    height: 160vw;
-    left: -30vw;
-    top: -115vw;
-    border-radius: 50%;
-    background-color: #E0C1E4;
-    z-index: -10000;
-}
-
-/* BODY CIRCLE */
-
-/* FOOTER CIRCLE */
+/* FOOTER CIRCLE (the big pink circle behind the footer) */
 
 .footer-circle {
     position: absolute;
@@ -28,5 +9,5 @@
     transform: translateX(-50%);
     border-radius: 50%;
     background-color: #E0C1E4;
-    z-index: 0;
+    z-index: -1;
 }

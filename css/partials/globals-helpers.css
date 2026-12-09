@@ -1,12 +1,11 @@
 /* GLOBAL HELPERS */
 
-@media (width<=768px) {
+@media (width <=768px) {
 
     .hide-on-mobile {
         position: absolute;
         top: -9999px;
         left: -9999px;
-
     }
 
 }
@@ -17,8 +16,6 @@
     left: -9999px;
 }
 
-
-
 .bg-light {
-    background-color: var(--bg-light, #F5F5F5);
+    background-color: var(--bg-light, #F9F9FF);
 }

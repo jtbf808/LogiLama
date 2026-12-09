@@ -1,47 +1,26 @@
+/* WHO WE HELP SECTION */
+/* The marquee cards are styled in marquee.css */
+
 .wwh {
-
-
-
     position: relative;
-    overflow: visible;
-    padding-block-start: 450px;
-    margin-block-start: -2px;
+    /* extra space at the top for the curve */
+    padding-block-start: calc(var(--section-space) + 18vw);
 
-    h2 {
-        text-align: center;
-        padding-bottom: none;
-    }
-
-    p {
-        margin: none;
-    }
-
-
-
+    /* THE CURVE BETWEEN THE LIGHT FEATURES SECTION AND THE PURPLE */
     &::before {
         content: "";
         position: absolute;
         top: 0;
-        left: -25%;
-        height: 563px;
-        /* aspect-ratio: 16 / 6; */
-        width: 150%;
-        /* border-radius: 0 0 100% 100%; */
-        /* border: 10px solid red; */
-        translate: 0 1px;
-        z-index: -1;
+        left: 0;
+        width: 100%;
+        /* a tiny bit shorter than the curve image (563) so no light line shows at the bottom */
+        aspect-ratio: 1600 / 555;
+        background-color: var(--bg-light);
         background-image: url('../../media/bottom-curve.svg');
-        background-size: 100%;
+        background-size: 100% auto;
+        background-position: center top;
         background-repeat: no-repeat;
-        background-position: center bottom;
-        background-color: var(--bg-light, #F9F9F9);
-
-
+        translate: 0 -1px;
+        z-index: -1;
     }
-
-
-
-
-
-
 }

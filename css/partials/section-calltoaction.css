@@ -1,21 +1,24 @@
+/* CALL TO ACTION SECTION */
+
 .cta {
-
     text-align: center;
+    padding-block-end: calc(var(--section-space) / 2);
 
-    .span {
-        color: #4941C0;
+    h2 {
+        max-width: 18ch;
+        margin-inline: auto;
+        font-size: var(--font-size-display);
+        line-height: 1.05;
+        letter-spacing: -0.035em;
     }
 
+    .highlight {
+        color: var(--accent-color);
+    }
 
-    h1 {
-        margin-block-start: 0;
+    .lead {
         margin-inline: auto;
-        font-size: 60px;
-        font-weight: 500;
-        /* text-wrap: balance; */
-        max-width: 22ch;
-        line-height: 1.1;
-        /* letter-spacing: -0.02em; */
-
+        margin-bottom: var(--unit-large);
+        color: var(--body-text-color);
     }
 }

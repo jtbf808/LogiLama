@@ -1,31 +1,28 @@
 /* GLOBAL COLUMN GRID */
 
 .row {
-    --grid-gap: var(--unit-xlarge);
+    --grid-gap: var(--unit-large);
     margin-block: var(--unit-xlarge);
 }
 
+/* ON SMALL SCREENS THE COLUMNS STACK, SO GIVE THEM SPACE BETWEEN */
 .row>* {
     margin-bottom: var(--grid-gap);
 }
 
 @media (width > 768px) {
     .row {
-        --grid-gap: 50px;
+        --grid-gap: 48px;
         display: grid;
         grid-template-columns: repeat(12, 1fr);
         gap: var(--grid-gap);
     }
 
 
-    .row {
-        --grid-gap: 50px;
-        display: grid;
-        grid-template-columns:
-            repeat(12, 1fr);
-        gap: var(--grid-gap);
+    /* ON BIG SCREENS THE GRID GAP DOES THE SPACING INSTEAD */
+    .row>* {
+        margin-bottom: 0;
     }
-
 
     .row {
         .one-whole {

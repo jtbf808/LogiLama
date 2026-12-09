@@ -1,137 +1,128 @@
+/* MARQUEE (the two scrolling rows of cards) */
+
 .wwh {
     overflow: clip;
-
 
     .marquee-boxes {
         overflow: clip;
         position: relative;
-        width: 99vw;
+        width: 100%;
     }
 
     .marquee-track {
         padding-block: calc(var(--unit-small) / 2);
 
-
-
-
         /* SET SPEED */
         --marquee-speed: 45s;
         /* SET DIRECTION TO FORWARDS OR REVERSE */
         --marquee-direction: reverse;
+
         display: flex;
         padding-inline-end: var(--unit-small, 1em);
         gap: var(--unit-small, 1em);
         width: max-content;
         animation: marquee-animate-boxes var(--marquee-speed, 10s) linear infinite var(--marquee-direction, forwards);
-
     }
 
     .marquee-card {
-        min-width: 350px;
+        width: 350px;
         height: 350px;
-        background-color: white;
+        background-color: var(--color-white);
         border-radius: var(--border-radius);
-        /* box-shadow: 0 0 20px 0 rgb(0 0 0 / .1); */
 
         display: grid;
         place-items: center;
         overflow: clip;
 
-
-
+        /* PHOTOS FILL THE WHOLE CARD */
         img {
-            max-width: 350px;
             width: 100%;
             height: 100%;
             object-fit: cover;
         }
 
-
+        /* LOGOS SIT IN THE MIDDLE WITH SPACE AROUND THEM */
         img.marquee-logo {
-            width: 80%;
-            height: 80%;
-            margin: 2em;
+            width: 60%;
+            height: 60%;
             object-fit: contain;
         }
 
-
-
+        /* QUOTE CARDS */
         blockquote {
             margin: 0;
             padding: 3em;
-            max-width: 450px;
             height: 100%;
             display: flex;
             flex-direction: column;
             justify-content: center;
             align-items: center;
             position: relative;
+            text-align: center;
 
+            p {
+                margin-bottom: var(--unit-medium);
+                font-size: var(--font-size-body);
+                line-height: 1.5;
+                color: var(--body-text-color);
+            }
 
+            /* NAME */
             cite {
-                font-size: 1.5rem;
+                font-size: var(--font-size-body);
+                font-style: normal;
                 font-weight: 700;
+                color: var(--body-text-color);
             }
 
-            div {
-                font-size: .5rem;
-                font-weight: 400;
+            /* JOB TITLE UNDER THE NAME */
+            span {
                 display: block;
-
+                font-size: var(--font-size-small);
+                font-weight: 400;
+                color: var(--muted-text-color);
             }
 
-
-
-
-
-
+            /* THE QUOTE MARKS IN THE CORNERS */
             &::before,
             &::after {
                 content: "";
-                width: 50px;
-                height: 50px;
+                width: 40px;
+                height: 40px;
                 position: absolute;
                 background-image: url("../../media/smart-qoute.svg");
                 background-size: contain;
                 background-repeat: no-repeat;
                 opacity: .2;
-
             }
-
 
             &::before {
                 top: 30px;
                 left: 30px;
                 rotate: 180deg;
-
-
             }
 
             &::after {
                 bottom: 30px;
                 right: 30px;
-
             }
-
-
-
-
-
         }
-
-
-
-
-
-
-
     }
-
-
-
-
-
 }
+
+
+/* SMALLER CARDS ON PHONES */
+@media (width <=768px) {
+    .wwh .marquee-card {
+        width: 260px;
+        height: 260px;
+
+        blockquote {
+            padding: 2.5em 2em;
+        }
+    }
+}
+
 
 @keyframes marquee-animate-boxes {
     to {

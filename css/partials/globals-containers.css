@@ -3,15 +3,18 @@
 .container {
     max-width: 1200px;
     margin-inline: auto;
-    padding-inline: var(--unit-small);
+    padding-inline: var(--unit-medium);
 }
 
-/* OPTIIONAL: ADD MORE CONTAINERS HERE IF NEEDED */
 
-
-.container-dashboard {
-    max-width: 1600px;
+/* SECTION INTRO = eyebrow + title + lead, centered above a section */
+.section-intro {
+    max-width: 720px;
     margin-inline: auto;
-    padding: var(--unit-small);
+    margin-bottom: var(--unit-xlarge);
+    text-align: center;
 
+    p {
+        margin-inline: auto;
+    }
 }

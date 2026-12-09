@@ -1,4 +1,4 @@
-/* TABEL OF CONTENTS FOR CSS */
+/* TABLE OF CONTENTS FOR CSS */
 
 
 /* GLOBAL STYLES (Variables, Resets, Colors, Typography, etc.) */
@@ -14,109 +14,23 @@
 @import url('partials/globals-helpers.css');
 
 
-/* LAYOUT STYLES (Div, Grid, Flexbox, etc.) */
-/* -----These define the overall layout structure of the project----- */
-
-
-
-/* PAGE STRUCTURE STYLES (Header, Footer, Logo, etc.) */
-/* -----These define the structure and layout of key page elements----- */
-
-@import url('partials/footer.css');
+/* PAGE SECTIONS (in the same order as the HTML) */
+/* -----Each section of the page has its own file----- */
 @import url('partials/hero.css');
 @import url('partials/section-overview.css');
 @import url('partials/section-features.css');
-@import url('partials/section-calltoaction.css');
 @import url('partials/section-whowehelp.css');
 @import url('partials/section-testimony.css');
+@import url('partials/section-calltoaction.css');
+@import url('partials/footer.css');
 
 
-/* UI STYLES (Buttons, Menu, Cards, etc.) */
-/* -----These define the appearance and behavior of user interface components----- */
-
+/* UI STYLES (Buttons, Marquee, etc.) */
+/* -----These define the appearance of user interface components----- */
 @import url('partials/ui-buttons.css');
 @import url('partials/marquee.css');
-/* @import url('partials/wrap.css'); */
 
-/* UNIQUE STYLES (Extras, Flavor, Animation, etc.) */
+
+/* UNIQUE STYLES (Extras, Flavor, etc.) */
 /* -----These add unique touches and personality to the project----- */
-
 @import url('partials/circles.css');
-
-
-
-
-.over-image {
-    z-index: 2;
-    position: relative;
-}
-
-
-/* IMAGE SKEW */
-
-.skewed-coded-manager {
-    /* Add your styles for the skewed coded manager image here */
-
-    transform: skewX(-4deg);
-    transform: skewY(-3deg);
-
-
-
-}
-
-.skewed-coded-procurement {
-    /* Add your styles for the skewed coded procurement image here */
-
-    transform: skewX(4deg);
-    transform: skewY(3deg);
-
-}
-
-
-
-.hero-overlap {
-    display: grid;
-    grid-template-columns: 45% 10% 45%;
-    grid-template-rows: 1fr;
-    align-items: center;
-    margin-inline: 10vw;
-
-    @media (width<1200px) {
-        margin-inline: var(--unit-small);
-    }
-
-
-    .text-box {
-        grid-column: 1 / 3;
-        grid-row: 1 / 2;
-        /* background-color: yellow; */
-        z-index: 20;
-
-
-
-        h1 {
-            font-size: 5.5vw;
-
-
-        }
-
-    }
-
-    .image-box {
-        grid-column: 2 / 4;
-        grid-row: 1 / 2;
-        /* background-color: lightblue; */
-        z-index: 10;
-
-        img {
-            max-width: none;
-            width: 100%;
-
-        }
-
-
-
-
-    }
-
-}

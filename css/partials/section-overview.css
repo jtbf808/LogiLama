@@ -1,49 +1,80 @@
+/* OVERVIEW SECTION */
+
 .overview {
-
     position: relative;
+    padding-block-start: var(--unit-xxlarge);
+    /* keep the curve inside this section */
+    overflow: clip;
 
-
-
+    /* THE BIG LIGHT CURVE BEHIND THE SECTION */
     &::before {
         content: "";
         position: absolute;
         top: 40%;
         left: -25%;
         aspect-ratio: 1 / 1;
-        width: 145%;
-        background-color: var(--bg-light, #F9F9F9);
+        width: 150%;
+        background-color: var(--bg-light);
         border-radius: 100% 100% 0 0;
-        z-index: -1;
+        z-index: 0;
 
+        /* ON PHONES, START THE CURVE LOWER SO IT DOESN'T CUT THROUGH THE TEXT */
+        @media (width <=768px) {
+            top: 72%;
+            left: -75%;
+            width: 250%;
+        }
     }
 
-
-    h2 {
-        font-size: 32px;
-        font-weight: 600px;
+    /* PUT THE CONTENT ABOVE THE CURVE */
+    .container {
+        position: relative;
+        z-index: 1;
     }
 
-    p {
-        font-size: 20px;
-        font-weight: 300;
+    /* LINE UP THE TEXT AND IMAGE IN THE MIDDLE */
+    .row {
+        align-items: center;
+    }
+
+    .lead {
+        margin-bottom: var(--unit-xlarge);
     }
 
     h3 {
-        padding-bottom: var(--unit-extrasmall);
-        font-size: 20px;
-        font-weight: 600;
+        margin-bottom: var(--unit-small);
+    }
+}
+
+
+/* CHECK LIST = a list with purple check marks instead of dots */
+.check-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+        position: relative;
+        padding-left: 36px;
+        margin-bottom: var(--unit-small);
+        color: var(--muted-text-color);
+        max-width: 48ch;
     }
 
-    .li.overview {
-        font-weight: 300;
-        font-size: 20px;
-        padding: 0;
-        padding-left: var(--unit-small);
+    /* THE CHECK MARK CIRCLE */
+    li::before {
+        content: "✓";
+        position: absolute;
+        left: 0;
+        top: 1px;
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        background-color: var(--accent-color);
+        color: var(--color-white);
+        font-size: 13px;
+        font-weight: 700;
+        line-height: 24px;
+        text-align: center;
     }
-
-
-
-
-
-
 }

@@ -8,22 +8,14 @@ body {
 
 
 
-
-/* SITE HEARDER */
+/* SITE HEADER */
 
 .site-header {
-
     z-index: 1000;
-
-
     padding-block: var(--site-header-block-padding);
+    background-color: var(--site-header-background-color);
 
-    background-color: var(--site-header-background-color, #fff);
-
-
-    /* PLACE LOGO ON LEFT AND NAV ON RIGHT */
-
-
+    /* PLACE LOGO ON LEFT, NAV IN THE MIDDLE, BUTTON ON RIGHT */
     .container {
         display: flex;
         justify-content: space-between;
@@ -31,110 +23,88 @@ body {
         gap: var(--unit-small);
     }
 
-    /* REMOVE UNDERLINES ON LINKS */
-
-    a {
+    /* REMOVE UNDERLINES ON LINKS (but leave the button alone) */
+    a:not(.button) {
         text-decoration: none;
-        color: var(--site-header-text-color, black);
+        color: var(--site-header-text-color);
     }
-
-
 
     /* SITE LOGO */
     .site-logo {
-
-        /* RENDER LOGO MARKS AND TEXT SIDE BY SIDE */
         display: flex;
         align-items: center;
         gap: var(--unit-extrasmall);
-
-        /* SET THE SIZE OF THE LOGO TEXT AND REMOVE MARGINS AND PADDING */
-        h1 {
-            font-size: 1.5em;
-            margin: 0;
-            padding: 0;
-        }
+        font-size: 22px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
     }
 
-    /* SITE NAV */
+    /* NAV LINKS */
+    .site-nav a {
+        font-size: 15px;
+        font-weight: 500;
 
-    .site-nav {
-
-
-        a {
-            color: var(--site-header-text-color, black);
+        &:hover {
+            color: var(--accent-color);
         }
-
-        /* SEE BELOW FOR SITE NAV */
-
     }
-
-
-
 }
 
-/* DEFAULT SITE NAV (NO MOBILE MENU) */
+
+
+/* DEFAULT SITE NAV (BIG SCREENS) */
 .site-nav {
 
     ul {
         display: flex;
         flex-wrap: wrap;
-        justify-content: end;
         margin: 0;
         padding: 0;
         list-style: none;
-        gap: 1em;
+        gap: var(--unit-large);
     }
 
-    li {
-        margin: 0;
-        padding: 0;
-    }
-
-    /* HIDE MENU BUTTON IF SITE NAV DOES NOT HAVE MOBILE MENU CLASS */
+    /* HIDE THE MENU BUTTON ON BIG SCREENS */
     .menu-button {
         position: absolute;
         top: -9999px;
         left: -9999px;
     }
-
-
 }
 
 
-/* SITE NAV WITH MOBILE NAV */
+
+/* HOW FAR EACH LINE MOVES TO MAKE THE X */
 :root {
     --top-line-translation: 20% 0%;
     --bot-line-translation: -35% 30%;
 }
 
 
-.site-nav.mobile-menu {
+/* MOBILE MENU (SMALL SCREENS ONLY) */
+/* No animation: the menu is simply hidden or shown. */
+@media (width <=768px) {
 
-    @media (width > 768px) {}
-
-    @media (width <=768px) {
+    .site-nav.mobile-menu {
 
         a {
-            color: var(--sitenav-drawer-menu-text-color, black);
+            font-size: var(--font-size-h3);
+            color: var(--sitenav-drawer-menu-text-color);
         }
 
         /* MENU BUTTON */
         .menu-button {
-
-
             position: absolute;
             top: var(--site-header-block-padding);
-            right: 1em;
+            right: var(--unit-small);
             left: auto;
             z-index: 900;
 
-
-            /*REMOVE DEFAULT BUTTON STYLING  */
+            /* REMOVE DEFAULT BUTTON STYLING */
             border: none;
             background-color: transparent;
-            font-size: inherit;
-
+            padding: var(--unit-extrasmall);
+            cursor: pointer;
 
             .menu-button-text {
                 position: absolute;
@@ -142,13 +112,13 @@ body {
                 left: -9999px;
             }
 
+            rect {
+                fill: var(--color-ink);
+            }
 
+            /* NAVICON ANIMATION (from class): squish the lines together, then turn them into an X */
             .menu-button-navicon {
                 scale: .8;
-
-                /* >* {
-                    transform-origin: center;
-                } */
 
                 &.rotate-to-x {
                     * {
@@ -157,7 +127,6 @@ body {
                 }
 
                 &.squish-to-x {
-
                     --squish-duration: .4s;
 
                     .top-line {
@@ -172,56 +141,41 @@ body {
                     .bot-line {
                         animation: navicon-squish-bottom-close var(--squish-duration) forwards;
                     }
-
                 }
-
-
-
             }
-
-
         }
 
-
+        /* THE MENU ITSELF: hidden above the screen by default */
         ul {
             display: flex;
-            flex-wrap: wrap;
-            list-style: none;
-            padding: 0;
-            margin: 0;
-            gap: 1em;
-            justify-content: end;
-
-
-
-
-            /* SITE NAV FOR SMALLER SCREENS  */
-
-            /* MOBILE SCREEN STYLING */
-            z-index: 50;
             position: fixed;
             top: -100%;
             left: 0;
-            display: block;
-            background-color: var(--sitenav-drawer-menu-background-color, white);
             width: 100%;
             height: 100%;
-            display: flex;
+            z-index: 50;
+            flex-direction: column;
             justify-content: center;
             align-items: center;
-            flex-direction: column;
+            gap: 1em;
+            background-color: var(--sitenav-drawer-menu-background-color);
+
+            /* SLIDE ANIMATION */
             translate: 0 0;
             transition: all 1s cubic-bezier(0, .94, 0, 1.01);
-
         }
 
+        /* WHEN OPEN: show the menu + turn the icon into an X */
         &[data-navstate="open"] {
+
+            /* slide the menu down onto the screen */
+            ul {
+                translate: 0 100%;
+            }
 
             .menu-button {
                 position: fixed;
             }
-
-
 
             .menu-button-navicon {
 
@@ -240,7 +194,6 @@ body {
                 }
 
                 &.squish-to-x {
-
                     --squish-duration: .4s;
 
                     .top-line {
@@ -255,25 +208,14 @@ body {
                     .bot-line {
                         animation: navicon-squish-bottom-open var(--squish-duration) linear forwards;
                     }
-
                 }
-
             }
-
-            ul {
-                translate: 0 100%;
-            }
-
-
         }
+    }
 
-
-
-
-
-
-
-
+    /* MAKE ROOM FOR THE MENU BUTTON NEXT TO THE LOGO */
+    .site-header .site-logo {
+        max-width: calc(100% - 3em);
     }
 }
 
@@ -364,30 +306,17 @@ body {
     }
 }
 
-/* FIX THE WITH OF THE LOGO ON SMALL SCREENS WITH A MOVILE MENU */
-@media (width <=768px) {
-    .site-header:has(.mobile-menu) .site-logo {
-        max-width: calc(100% - 3em);
-    }
-}
-
-
 
 
 .site-main {
     overflow: clip;
-    /* min-height: 100vw; */
+    /* stops the long marquee track from making the whole page wider than the screen */
+    min-width: 0;
 }
 
 
 
+/* EVERY SECTION GETS THE SAME SPACING */
 section {
-
-    padding: var(--unit-large) 0;
-
+    padding-block: var(--section-space);
 }
-
-/* HERO SECTION */
-
-
-/*  TWO COLUMNS LAYOUT WITH AN ASIDE */

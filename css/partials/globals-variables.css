@@ -2,27 +2,52 @@
 :root {
 
 
-    /* Premitives */
+    /* PRIMITIVES (raw colors, use these to build the colors below) */
     --color-purple-light: #C9BAFF;
+    --color-purple-pale: #F4F2FF;
+    --color-purple: #4941C0;
+    --color-purple-dark: #352E9A;
+    --color-ink: #16151F;
+    --color-gray: #55536A;
+    --color-white: #FFFFFF;
 
 
     /* MAIN UI COLORS */
     --body-background: var(--color-purple-light);
-    --bg-light: #f9f9f9;
-    --body-text-color: #222;
+    --bg-light: #F9F9FF;
+    --body-text-color: var(--color-ink);
+    --muted-text-color: var(--color-gray);
+    --accent-color: var(--color-purple);
 
 
     /* LINK (COLORS) */
-    --link-color: #ffffff;
+    --link-color: var(--color-purple);
 
 
     /* LINK HOVER (COLORS) */
-    --link-hover-color: #C9BAFF;
+    --link-hover-color: var(--color-purple-dark);
 
 
-    /* TYPOGRAPHY */
-    --body-font-family: 'Inter', 'Gotham A', 'Gotham B', sans-serif;
-    --heading-font-family: 'Inter', 'Futura PT', sans-serif;
+    /* TYPOGRAPHY: FONTS */
+    --body-font-family: 'Inter', system-ui, sans-serif;
+    --heading-font-family: 'Inter', system-ui, sans-serif;
+
+
+    /* TYPOGRAPHY: TYPE SCALE (DESKTOP) */
+    /* Every font size on the site comes from this list. */
+    /* Change a number here and it updates everywhere. */
+    --font-size-display: 72px;
+    /* the hero h1 + big stat numbers */
+    --font-size-h2: 44px;
+    /* section titles */
+    --font-size-h3: 24px;
+    /* card + feature titles */
+    --font-size-lead: 20px;
+    /* intro paragraphs under a title */
+    --font-size-body: 17px;
+    /* normal paragraphs */
+    --font-size-small: 14px;
+    /* eyebrows, captions, footer */
 
 
     /* SIZING UNITS */
@@ -31,23 +56,39 @@
     --unit-medium: 1.5rem;
     --unit-large: 2rem;
     --unit-xlarge: 3rem;
+    --unit-xxlarge: 6rem;
+
+    /* SPACE ABOVE + BELOW EVERY SECTION */
+    --section-space: 120px;
+
 
     /* SITE STRUCTURE COLORS */
-    --site-header-background-color: #F9F9FF;
-    --site-header-text-color: #000;
-    --site-header-block-padding: var(--unit-medium);
+    --site-header-background-color: var(--bg-light);
+    --site-header-text-color: var(--color-ink);
+    --site-header-block-padding: var(--unit-small);
 
-    --site-footer-background-color: var(--color-purple-light);
-    --site-footer-text-color: #000;
+    --site-footer-text-color: var(--color-ink);
 
     --sitenav-drawer-menu-background-color: var(--color-purple-light);
-    --sitenav-drawer-menu-text-color: #000;
+    --sitenav-drawer-menu-text-color: var(--color-ink);
 
 
+    /* BORDER RADIUS */
+    --border-radius: 32px;
+    --border-radius-small: 16px;
 
-    /* BOARDER RADIUS VARIABLE */
-
-    --border-radius: 40px;
+}
 
 
+/* SMALLER SCREENS: SHRINK THE TYPE SCALE + SPACING */
+@media (width <=768px) {
+    :root {
+        --font-size-display: 44px;
+        --font-size-h2: 32px;
+        --font-size-h3: 21px;
+        --font-size-lead: 18px;
+        --font-size-body: 16px;
+
+        --section-space: 72px;
+    }
 }

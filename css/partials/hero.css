@@ -1,44 +1,43 @@
+/* HERO */
+
 .new-hero {
-
-    background-color: #F9F9FF;
-
+    background-color: var(--bg-light);
     text-align: center;
-    /* padding: var(--unit-xlarge) var(--unit-small); */
-
-
+    padding-block-end: 0;
+    padding-block-start: var(--unit-xxlarge);
 
     h1 {
-        margin-block-start: 0;
-        padding-top: var(--unit-xlarge);
-        font-size: 60px;
-        font-weight: 500;
-        letter-spacing: -0.01em;
-
-    }
-
-
-
-    p {
-        /* max-width: none; */
+        max-width: 14ch;
         margin-inline: auto;
-        font-size: 20px;
-        font-weight: 300;
+        margin-bottom: var(--unit-medium);
     }
 
+    .eyebrow {
+        margin-inline: auto;
+        margin-bottom: var(--unit-medium);
+    }
 
+    .hero-lead {
+        max-width: 40ch;
+        margin-inline: auto;
+        margin-bottom: var(--unit-large);
+        font-size: var(--font-size-lead);
+    }
 
-    /* img {
-        max-width: 800px;
-        position: absolute;
-        left: 50%;
-        transform: translateX(-50%);
-    } */
+    /* THE TWO BUTTONS SIDE BY SIDE */
+    .hero-buttons {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: var(--unit-medium);
+        margin-bottom: var(--unit-xlarge);
+    }
 
-
+    /* ONLY SHOW THE TOP OF THE DASHBOARD IMAGE */
     .cropped-image {
         height: 26vw;
         overflow: hidden;
-        /* border: 20px solid red; */
         position: relative;
 
         .img-wrapper {
@@ -46,62 +45,26 @@
             margin-inline: auto;
             padding-inline: var(--unit-large);
         }
-
-
-
-
-        /* &:after {
-            content: "";
-            display: block;
-            position: absolute;
-            bottom: -2px;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-image: url('../../media/hero-bottom-curve.svg');
-            background-size: 100%;
-            background-position: center bottom;
-            background-repeat: no-repeat;
-            z-index: 10;
-
-                  
-
-        } */
-
-
     }
-
 }
 
-
-.section-test {
-    position: relative;
-    z-index: 10;
-    width: 100vw;
-    min-height: 150vw;
-    margin: none;
-}
 
 
 /* CIRCULAR TEXT AND MASK */
 /* add class="circular-text-and-mask-parent" to the parent section */
 .circular-text-and-mask-parent {
-    --inside-circle-color: #F9F9FF;
-    --outside-circle-color: #C9BAFF;
-    --circle-text-color: black;
+    --inside-circle-color: var(--bg-light);
+    --outside-circle-color: var(--color-purple-light);
+    --circle-text-color: var(--color-ink);
     overflow: clip;
     position: relative;
-    background-color: var(--inside-circle-color, white);
+    background-color: var(--inside-circle-color);
 
     .circle-content {
+        padding-inline: var(--unit-medium);
         text-align: center;
         position: relative;
         z-index: 200;
-
-        /* OPTIONAL WHITE FADE */
-        /* img {
-      box-shadow: 0 60px 30px 15px var(--inside-circle-color, white);
-    } */
     }
 
     .circle-wrapper {
@@ -110,6 +73,8 @@
         bottom: 0;
         width: 100%;
         overflow: clip;
+        /* let clicks pass through the circle SVGs to the buttons underneath */
+        pointer-events: none;
     }
 
     .circle-svg-mask {
@@ -122,6 +87,7 @@
         z-index: 300;
     }
 
+    /* THE CIRCLE TEXT (sits BEHIND the image: z-index 100 vs 200) */
     .circle-svg-text {
         width: 200%;
         max-width: 200%;
@@ -130,32 +96,42 @@
         bottom: 0;
         left: -50%;
         rotate: 0deg;
-        /* scale: 0.99; */
         translate: 0 -.7em;
+        /* SPIN: one full turn every 120 seconds */
         animation: rotate-circle-text 120s reverse linear infinite;
         z-index: 100;
 
-        /* OPTIONAL HIDE ON MOBILE */
+        /* HIDE ON MOBILE */
         @media (width <=768px) {
-            display: none
+            display: none;
         }
-
     }
 
     .circle-text textPath {
-        fill: var(--circle-text-color, black);
+        fill: var(--circle-text-color);
         font-size: calc(3rem - 2vw);
-        font-weight: bold;
+        font-weight: 600;
+        letter-spacing: 0.02em;
     }
 
     .circle-svg-mask-blocker {
-        fill: var(--outside-circle-color, black);
+        fill: var(--outside-circle-color);
         translate: 0 1px;
     }
 }
 
+
+/* CIRCLE TEXT SPIN ANIMATION */
 @keyframes rotate-circle-text {
     to {
         rotate: 360deg;
+    }
+}
+
+
+/* ON PHONES, SHOW MORE OF THE DASHBOARD */
+@media (width <=768px) {
+    .new-hero .cropped-image {
+        height: 50vw;
     }
 }

@@ -4,44 +4,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LogiLama</title>
+    <title>LogiLama | Logistics made simple</title>
     <meta name="description"
         content="This is the landing page for LogiLama, a web-based system hub for logistics, inventory, and real-time communication.">
-    <!-- Add your CSS file link here -->
+
+    <!-- GOOGLE FONT (INTER) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&display=swap" rel="stylesheet">
+
+    <!-- MAIN CSS FILE -->
     <link rel="stylesheet" href="css/style.css">
-
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
-    </style>
-
 </head>
 
 <body>
 
 
+    <!-- ========== HEADER ========== -->
     <header class="site-header">
-
         <div class="container">
-            <div class="site-logo">
-                <img src="media/logo.svg" alt="Simple-Base-Logo" width="40" height="40">
-                <h1><a href="index.html">LogiLama</a></h1>
-            </div>
-            <!-- <nav class="site-nav mobile-menu">
-                <button class="menu-button">
-                    <svg class="menu-button-navicon rotate-to-x squish-to-x" width="30" height="24">
-                        <rect class="top-line" x="0" y="0" height="4" width="30"></rect>
-                        <rect class="mid-line" x="0" y="10" height="4" width="30"></rect>
-                        <rect class="bot-line" x="0" y="20" height="4" width="30"></rect>
-                    </svg>
-                    <span class="menu-button-text">Menu</span>
-                </button>
-                <ul>
-                    <li><a href="#overview">Overview</a></li>
-                    <li><a href="#features">Features</a></li>
-                    <li><a href="#whowehelp">Who we help</a></li>
-                </ul>
-            </nav> -->
 
+            <!-- The logo is NOT an h1 anymore. The page only gets ONE h1 (in the hero). -->
+            <a class="site-logo" href="index.html">
+                <img src="media/logo.svg" alt="" width="36" height="36">
+                <span>LogiLama</span>
+            </a>
 
             <nav class="site-nav mobile-menu">
                 <button class="menu-button">
@@ -59,17 +46,8 @@
                 </ul>
             </nav>
 
-
-
-
-
-
-
-
-
-
             <div class="header-cta">
-                <a href="#" class="button alt hide-on-mobile">Request a Demo</a>
+                <a href="#demo" class="button hide-on-mobile">Request a demo</a>
             </div>
 
         </div>
@@ -77,60 +55,63 @@
 
 
 
-
-
     <main class="site-main">
 
+
+        <!-- ========== HERO ========== -->
         <section class="new-hero circular-text-and-mask-parent">
 
             <div class="circle-content">
-
-                <!-- ADD CIRCULAR CONTENT TO BE MASKED HERE -->
+                <p class="eyebrow">Logistics, inventory &amp; team chat in one hub</p>
                 <h1>Logistics made simple</h1>
-                <p>Real-time data and communications that help you<br>make the best decisions now</p>
-                <button class="hero-button">Your next step →</button>
-                <div class="cropped-image">
-                    <div class="img-wrapper">
-                        <img src="media/dashboard-chris.svg" alt="Dashboard View" width="827" height="782.89">
-                    </div>
+                <p class="hero-lead">Real-time data and communication that help you make the best decisions, right
+                    now.</p>
+
+                <div class="hero-buttons">
+                    <a href="#overview" class="text-link">See how it works →</a>
                 </div>
 
+                <div class="cropped-image">
+                    <div class="img-wrapper">
+                        <img src="media/dashboard-chris.svg" alt="The LogiLama manager dashboard" width="827"
+                            height="783">
+                    </div>
+                </div>
             </div>
 
-            <!-- ADD CIRCLE SVGʻs HERE -->
+            <!-- CIRCLE SVGs (the text no longer spins, it just sits still) -->
             <div class="circle-wrapper">
 
-                <svg viewBox="0 0 2500 2500" class="circle-svg-mask">
+                <svg viewBox="0 0 2500 2500" class="circle-svg-mask" aria-hidden="true">
                     <path class="circle-svg-mask-blocker"
                         d="M0,0v2500h2500V0H0ZM1250,2445.8c-660.4,0-1195.8-535.4-1195.8-1195.8S588.2,55.6,1247.5,54.2h4.6c659.4,1.1,1193.7,536.1,1193.7,1195.8S1910.4,2445.8,1250,2445.8Z" />
                 </svg>
 
-                <svg viewBox="0 0 2500 2500" class="circle-svg-text">
-                    <!-- Draw a Circular path -->
+                <svg viewBox="0 0 2500 2500" class="circle-svg-text" aria-hidden="true">
                     <defs>
-                        <path id="circlePath" class="circle-path"
+                        <path id="circlePath"
                             d="M1252.1,54.2h-4.6C588.2,55.6,54.2,589.6,54.2,1250S589.6,2445.8,1250,2445.8S2445.8,1909.7,2445.8,1250S1911.5,55.3,1252.1,54.2Z" />
                     </defs>
-
-                    <!-- Attach text to the circular path -->
                     <text class="circle-text">
                         <textPath href="#circlePath" startOffset="50%" text-anchor="middle">
-                            Real time logisitics · All in one hub · In system chat · Real time data · Multiple types of
-                            dashboards · PDF exports · In system calendar · Real time logisitics · All in one hub · In
-                            system chat · Real time data · Multiple types of dashboards · PDF exports · In system
-                            calendar · Real time logisitics · All in one hub · In system chat · Real time data ·
-                            Multiple types of dashboards · PDF exports · In system calendar · Real time logisitics · All
-                            in one hub · In system chat · Real time data · Multiple types of dashboards · PDF exports ·
-                            In system calendar · Real time logisitics · All in one hub · In system chat · Real time data
-                            · Multiple types of dashboards · PDF exports · In system calendar · Real time logisitics ·
-                            All in one hub · In system chat · Real time data · Multiple types of
-                            dashboards · PDF exports · In system calendar · Real time logisitics · All in one hub · In
-                            system chat · Real time data · Multiple types of dashboards · PDF exports · In system
-                            calendar · Real time logisitics · All in one hub · In system chat · Real time data ·
-                            Multiple types of dashboards · PDF exports · In system calendar · Real time logisitics · All
-                            in one hub · In system chat · Real time data · Multiple types of dashboards · PDF exports ·
-                            In system calendar · Real time logisitics · All in one hub · In system chat · Real time data
-                            · Multiple types of dashboards · PDF exports · In system calendar ·
+                            Real-time logistics · All in one hub · In-system chat · Real-time data · Multiple
+                            dashboards · PDF exports · In-system calendar · Real-time logistics · All in one hub ·
+                            In-system chat · Real-time data · Multiple dashboards · PDF exports · In-system calendar ·
+                            Real-time logistics · All in one hub · In-system chat · Real-time data · Multiple
+                            dashboards · PDF exports · In-system calendar · Real-time logistics · All in one hub ·
+                            In-system chat · Real-time data · Multiple dashboards · PDF exports · In-system calendar ·
+                            Real-time logistics · All in one hub · In-system chat · Real-time data · Multiple
+                            dashboards · PDF exports · In-system calendar · Real-time logistics · All in one hub ·
+                            In-system chat · Real-time data · Multiple dashboards · PDF exports · In-system calendar ·
+                            Real-time logistics · All in one hub · In-system chat · Real-time data · Multiple
+                            dashboards · PDF exports · In-system calendar · Real-time logistics · All in one hub ·
+                            In-system chat · Real-time data · Multiple dashboards · PDF exports · In-system calendar ·
+                            Real-time logistics · All in one hub · In-system chat · Real-time data · Multiple
+                            dashboards · PDF exports · In-system calendar · Real-time logistics · All in one hub ·
+                            In-system chat · Real-time data · Multiple dashboards · PDF exports · In-system calendar ·
+                            Real-time logistics · All in one hub · In-system chat · Real-time data · Multiple
+                            dashboards · PDF exports · In-system calendar · Real-time logistics · All in one hub ·
+                            In-system chat · Real-time data · Multiple dashboards · PDF exports · In-system calendar ·
                         </textPath>
                     </text>
                 </svg>
@@ -141,493 +122,345 @@
 
 
 
-
-
-
+        <!-- ========== OVERVIEW ========== -->
         <section id="overview" class="overview">
-
-
             <div class="container">
                 <div class="row">
+
                     <div class="col-6">
-                        <h2>Graphs for your individual needs</h2>
-                        <p>All of Logilamas graphs are made with you in mind. Personalized graphs and charts based on
-                            what you do nothing more nothing less.</p>
+                        <p class="eyebrow">Overview</p>
+                        <h2>Graphs built around the work you do</h2>
+                        <p class="lead">Every LogiLama dashboard is built for your role. You see the numbers you need,
+                            nothing more and nothing less.</p>
 
-                        <br>
-                        <br>
-                        <br>
-                        <br>
-
-
-
-                        <h3>Manager Overview</h3>
-                        <ul class="overview-list">
-                            <li>Total Sales: A live view by day, week & month.</li>
-                            <li>Sales Pace: A sales pace to help you track if you’re on target or
-                                not.
-                            </li>
-                            <li>KPI Cards: Live cards to help you see how things are going on a
-                                customer by customer
-                                view.
-                            </li>
+                        <h3>Manager overview</h3>
+                        <ul class="check-list">
+                            <li><strong>Total sales.</strong> A live view by day, week and month.</li>
+                            <li><strong>Sales pace.</strong> See at a glance if you're on target.</li>
+                            <li><strong>KPI cards.</strong> Live cards that show how things are going for each
+                                customer.</li>
                         </ul>
-
-
                     </div>
 
-
-
                     <div class="col-6">
-                        <img src="media/manager-hero.png" alt="Skewed Manager View" width="743.44" height="603.58">
-
+                        <img src="media/manager-hero.png" alt="The manager dashboard shown at an angle" width="744"
+                            height="604">
                     </div>
 
                 </div>
             </div>
-
         </section>
 
 
 
+        <!-- ========== FEATURES ========== -->
         <section id="features" class="features bg-light">
 
-
+            <!-- MAIN FEATURES -->
             <div class="container">
 
-
-                <h2>Features that actually matter</h2>
-                <p>We know that graphs can be scary, but they dont have to:</p>
-
-
-
-                <!-- <div class="row">
-
-                    <div class="livegraphs col-4">
-                        <h3>Live Graphs</h2>
-                    </div>
-
-                    <div class="bespokecharts col-4">
-                        <h3>Bespoke Charts</h3>
-                    </div>
-
-                    <div class="uniquealerts col-4">
-                        <h3>Unique StatusAlerts</h3>
-                    </div>
-                </div> -->
-
-
-
-
-                <div class="row">
-                    <div class="tabs col-7">
-                        <img src="media/daily-total-sales.svg" alt="Live Graph" width="692" height="418">
-                    </div>
-
-                    <div class="text col-5">
-                        <h2>Live Graphs</h2>
-                        <h3>Real-time Updated Charts</h3>
-                        <p>These live charts & graphs show you a real time view on what’s most important to know in the
-                            now.
-                            Unique and simple ways to look at the big number or idea and a graph to go along with it and
-                            live updated ui design to give you the quickest form of information if you’re on the go to
-                            your next meeting.</p>
-                    </div>
-
-
+                <div class="section-intro">
+                    <p class="eyebrow">Features</p>
+                    <h2>Features that actually matter</h2>
+                    <p class="lead">Graphs can be scary. They don't have to be.</p>
                 </div>
 
-                <div class="row swapped">
-                    <div class="tabs col-7">
-                        <img src="media/stockl-status.svg" alt="Bespoke Chart" width="692" height="418">
+                <div class="row feature-row">
+                    <div class="col-7">
+                        <img src="media/daily-total-sales.svg" alt="Daily total sales line graph" width="692"
+                            height="418">
                     </div>
-
-                    <div class="text col-5">
-                        <h2>Status Alerts</h2>
-                        <h3>Live Alerts with Quick Command Buttons</h3>
-                        <p>Stay informed with real-time alerts and take immediate action with our quick command buttons.
-                            These alerts are designed to give you the information you need when you need it, without the
-                            clutter of unnecessary details.</p>
+                    <div class="col-5">
+                        <p class="eyebrow">Live graphs</p>
+                        <h3>Charts that update in real time</h3>
+                        <p>See what matters most right now. Each chart pairs one big number with a simple graph, so
+                            you can get the full picture in seconds, even on the way to your next meeting.</p>
                     </div>
-
-
                 </div>
 
-                <div class="row">
-                    <div class="tabs col-7">
-                        <img src="media/sales-pace.svg" alt="Live Graph" width="692" height="418">
+                <div class="row feature-row swapped">
+                    <div class="col-7">
+                        <img src="media/stockl-status.svg" alt="Current stock status table with reorder buttons"
+                            width="692" height="418">
                     </div>
-
-                    <div class="text col-5 swapped">
-                        <h2>Bespoke Charts</h2>
-                        <h3>Custom Made Charts</h3>
-                        <p>These unique charts were made after countless months of thinking about what do you actually
-                            need to see and know and what is just noise on a graph. The show clear graphs even if we
-                            need to make the as custom as possible is where we strive at. Every business if different
-                            and you deserve logistics that are smooth like wine.</p>
+                    <div class="col-5">
+                        <p class="eyebrow">Status alerts</p>
+                        <h3>Live alerts with quick command buttons</h3>
+                        <p>Get an alert the moment stock runs low, then act on it with one click. You get the
+                            information you need when you need it, without the clutter.</p>
                     </div>
+                </div>
 
-
+                <div class="row feature-row">
+                    <div class="col-7">
+                        <img src="media/sales-pace.svg" alt="Daily sales pace bar chart by department" width="692"
+                            height="418">
+                    </div>
+                    <div class="col-5">
+                        <p class="eyebrow">Bespoke charts</p>
+                        <h3>Custom charts for your business</h3>
+                        <p>We spent months asking one question: what do you actually need to see, and what is just
+                            noise? Every business is different, so we build charts as custom as you need them.</p>
+                    </div>
                 </div>
 
             </div>
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+            <!-- SMALLER FEATURES -->
             <div class="container">
-                <h2>Just some more features to consider</h2>
-                <p>Aside from our heavy hitters, look at some of the small things in life:</p>
 
+                <div class="section-intro">
+                    <h2>And a few more things you'll love</h2>
+                    <p class="lead">Beyond the big features, here are some of the small things that make a
+                        difference.</p>
+                </div>
 
+                <div class="row small-features">
 
-
-
-                <div class="row">
-                    <div class="col-7">
-                        <img src="media/weekly-order.svg" alt="Live Arrow image" width="387" height="324">
-
-                        <h2>Live Arrows</h2>
-
-                        <p class="lead">See real-time updates with our live arrows feature. From opening to closing time
-                            you can
-                            see
-                            scale all your information off this arrow.</p>
+                    <div class="col-6">
+                        <img src="media/weekly-order.svg" alt="Weekly order status card" width="387" height="324">
+                        <h3>Live arrows</h3>
+                        <p>Follow every order from opening to closing time with one live progress bar.</p>
                     </div>
 
-                    <div class="col-5">
-                        <img src="media/weekly-spending.svg" alt="Weekly Spending" width="387" height="324">
-
-                        <h2>Weekly Spending</h2>
-                        <p class="lead">Track your weekly spending with our intuitive dashboard. Visualize your expenses
-                            and make
-                            informed financial decisions.</p>
-                    </div>
-                    <div class="col-7">
-                        <img src="media/daily-avg.svg" alt="Daily Average" width="387" height="324">
-
-                        <h2>Daily Average</h2>
-
-                        <p class="lead">Track your daily average with our intuitive dashboard. Visualize your
-                            performance and make
-                            informed decisions.</p>
+                    <div class="col-6">
+                        <img src="media/weekly-spending.svg" alt="Weekly spending bar chart" width="387" height="324">
+                        <h3>Weekly spending</h3>
+                        <p>Track your weekly spending and compare it with last week at a glance.</p>
                     </div>
 
-                    <div class="col-5">
-                        <img src="media/delivery-status.svg" alt="Delivery Status" width="387" height="324">
+                    <div class="col-6">
+                        <img src="media/daily-avg.svg" alt="Daily average purchases line graph" width="387"
+                            height="324">
+                        <h3>Daily average</h3>
+                        <p>Watch your daily average through the day and see how it compares with yesterday.</p>
+                    </div>
 
-                        <h2>Delivery Status</h2>
-                        <p class="lead">Monitor your delivery status in real-time with our intuitive dashboard. Stay
-                            informed about
-                            the progress of your shipments and make timely decisions.</p>
-
-
+                    <div class="col-6">
+                        <img src="media/delivery-status.svg" alt="Delivery status list" width="387" height="324">
+                        <h3>Delivery status</h3>
+                        <p>See where every shipment is, from placed to delivered, so you can plan ahead.</p>
                     </div>
 
                 </div>
 
-
-
-
-
-
-
-
+            </div>
 
         </section>
 
 
 
-
-
+        <!-- ========== WHO WE HELP (marquee) ========== -->
         <section id="whowehelp" class="wwh">
 
+            <div class="container">
+                <div class="section-intro">
+                    <p class="eyebrow">Who we help</p>
+                    <h2>Some of the people we've helped</h2>
+                </div>
+            </div>
 
 
-
-            <h2>Some of the people we've helped</h2>
-
+            <!-- MARQUEE ROW 1 -->
             <div class="marquee-boxes">
                 <div class="marquee-track">
 
                     <div class="marquee-card">
-                        <img class="marquee-logo" src="media/wholefoods.png" alt="Whole Foods logo" width="350"
-                            height="350">
+                        <img class="marquee-logo" src="media/wholefoods-logo.png" alt="Whole Foods logo" width="249"
+                            height="249">
                     </div>
                     <div class="marquee-card">
                         <img src="media/retail-worker.webp" alt="Retail worker 1" width="1060" height="1060">
                     </div>
                     <div class="marquee-card">
                         <blockquote>
-                            <p>Logilama has helped us minimize our losses with our meat business by seeing which meat
-                                we need to buy!</p>
-                            <cite>- Tracey <div>(Foodland Meat Specialist)</div></cite>
+                            <p>LogiLama has helped us minimize losses in our meat business by showing which meat we
+                                need to buy!</p>
+                            <cite>Tracey <span>Foodland Meat Specialist</span></cite>
                         </blockquote>
                     </div>
                     <div class="marquee-card">
-                        <img class="marquee-logo" src="media/foodland.png" alt="Foodland logo" width="350" height="350">
+                        <img class="marquee-logo" src="media/foodland-logo.png" alt="Foodland logo" width="262"
+                            height="72">
                     </div>
                     <div class="marquee-card">
                         <img src="media/retail-worker2.jpeg" alt="Retail worker 2" width="628" height="488">
                     </div>
                     <div class="marquee-card">
                         <blockquote>
-                            <p>Logilama has made my job easier and now I have more free time to support customers!</p>
-                            <cite>- Josh <div>(Whole Foods Worker)</div></cite>
+                            <p>LogiLama has made my job easier, and now I have more free time to help customers!</p>
+                            <cite>Josh <span>Whole Foods Team Member</span></cite>
                         </blockquote>
                     </div>
 
 
-                    <!-- DUP -->
-                    <div class="marquee-card">
-                        <img class="marquee-logo" src="media/wholefoods.png" alt="Whole Foods logo" width="350"
-                            height="350">
+                    <!-- DUPLICATE (must match the first set exactly so the loop is seamless) -->
+                    <div class="marquee-card" aria-hidden="true">
+                        <img class="marquee-logo" src="media/wholefoods-logo.png" alt="" width="249" height="249">
                     </div>
-                    <div class="marquee-card">
-                        <img src="media/retail-worker.webp" alt="Retail worker 1" width="1060" height="1060">
+                    <div class="marquee-card" aria-hidden="true">
+                        <img src="media/retail-worker.webp" alt="" width="1060" height="1060">
                     </div>
-                    <div class="marquee-card">
+                    <div class="marquee-card" aria-hidden="true">
                         <blockquote>
-                            <p>Logilama has helped us minimize our losses with our meat business by seeing which meat
-                                we need to buy!</p>
-                            <cite>- Tracey <div>(Foodland Meat Specialist)</div></cite>
+                            <p>LogiLama has helped us minimize losses in our meat business by showing which meat we
+                                need to buy!</p>
+                            <cite>Tracey <span>Foodland Meat Specialist</span></cite>
                         </blockquote>
                     </div>
-                    <div class="marquee-card">
-                        <img class="marquee-logo" src="media/foodland.png" alt="Foodland logo" width="350" height="350">
+                    <div class="marquee-card" aria-hidden="true">
+                        <img class="marquee-logo" src="media/foodland-logo.png" alt="" width="262" height="72">
                     </div>
-                    <div class="marquee-card">
-                        <img src="media/retail-worker2.jpeg" alt="Retail worker 2" width="628" height="488">
+                    <div class="marquee-card" aria-hidden="true">
+                        <img src="media/retail-worker2.jpeg" alt="" width="628" height="488">
                     </div>
-                    <div class="marquee-card">
+                    <div class="marquee-card" aria-hidden="true">
                         <blockquote>
-                            <p>Logilama has made my job easier and now I have more free time to support customers!</p>
-                            <cite>- Josh <div>(Whole Foods Worker)</div></cite>
+                            <p>LogiLama has made my job easier, and now I have more free time to help customers!</p>
+                            <cite>Josh <span>Whole Foods Team Member</span></cite>
                         </blockquote>
                     </div>
-
-
-
-
 
                 </div>
-
-
-
-                <div class="marquee-boxes">
-                    <div class="marquee-track" style="--marquee-direction: forwards;">
-                        <div class="marquee-card">
-                            <img class="marquee-logo" src="media/times.png" alt="Times logo" width="350" height="350">
-                        </div>
-                        <div class="marquee-card">
-                            <img src="media/we-premote.webp" alt="Retail worker 3" width="628" height="488">
-                        </div>
-                        <div class="marquee-card">
-                            <blockquote>
-                                <p>I love LogiLama!!</p>
-                                <cite>- Derek <div>Manager at Trader Joes LA</div></cite>
-                            </blockquote>
-                        </div>
-                        <div class="marquee-card">
-                            <img class="marquee-logo" src="media/traderjoes.png" alt="Trader Joes logo" width="350"
-                                height="350">
-                        </div>
-                        <div class="marquee-card">
-                            <img src="media/overview-career-paths-store.webp" alt="Retail worker 4" width="628"
-                                height="488">
-                        </div>
-                        <div class="marquee-card">
-                            <blockquote>
-                                <p>Thanks to LogiLama, placing orders have been very simple and the chat system is nice
-                                    also! </p>
-                                <cite>- Mary <div>Order Supplier for Times</div></cite>
-                            </blockquote>
-                        </div>
-
-
-                        <!-- DUP -->
-                        <div class="marquee-card">
-                            <img class="marquee-logo" src="media/times.png" alt="Times logo" width="350" height="350">
-                        </div>
-                        <div class="marquee-card">
-                            <img src="media/we-premote.webp" alt="Retail worker 3" width="628" height="488">
-                        </div>
-                        <div class="marquee-card">
-                            <blockquote>
-                                <p>I love LogiLama!!</p>
-                                <cite>- Derek <div>Manager at Trader Joes LA</div></cite>
-                            </blockquote>
-                        </div>
-                        <div class="marquee-card">
-                            <img src="media/overview-career-paths-store.webp" alt="Retail worker 4" width="628"
-                                height="488">
-                        </div>
-                        <div class="marquee-card">
-                            <img class="marquee-logo" src="media/traderjoes.png" alt="Trader Joes logo" width="350"
-                                height="350">
-                        </div>
-                        <div class="marquee-card">
-                            <blockquote>
-                                <p>Thanks to LogiLama, placing orders have been very simple and the chat system is nice
-                                    also! </p>
-                                <cite>- Mary <div>Order Supplier for Times</div></cite>
-                            </blockquote>
-                        </div>
-
-
-
-                    </div>
-
-
-
-
-                </div>
-
-
-        </section>
-
-        <!-- 
-        <section class="testimony">
-
-
-            <div class="container">
-
-                <h2> Don't trust us, trust in the data.</h2>
-
-                <img class="testimony-image" src="media/testimon.svg" alt="Tracey Testimony" width="876" height="255">
-
-
-
-
             </div>
 
 
-        </section> -->
+            <!-- MARQUEE ROW 2 (moves the other way) -->
+            <div class="marquee-boxes">
+                <div class="marquee-track" style="--marquee-direction: forwards;">
 
+                    <div class="marquee-card">
+                        <img class="marquee-logo" src="media/times-logo.png" alt="Times Supermarkets logo" width="272"
+                            height="104">
+                    </div>
+                    <div class="marquee-card">
+                        <img src="media/we-premote.webp" alt="Retail worker 3" width="600" height="800">
+                    </div>
+                    <div class="marquee-card">
+                        <blockquote>
+                            <p>I love LogiLama!</p>
+                            <cite>Derek <span>Manager at Trader Joe's LA</span></cite>
+                        </blockquote>
+                    </div>
+                    <div class="marquee-card">
+                        <img class="marquee-logo" src="media/traderjoes-logo.png" alt="Trader Joe's logo" width="255"
+                            height="263">
+                    </div>
+                    <div class="marquee-card">
+                        <img src="media/overview-career-paths-store.webp" alt="Retail worker 4" width="1456"
+                            height="1388">
+                    </div>
+                    <div class="marquee-card">
+                        <blockquote>
+                            <p>Thanks to LogiLama, placing orders is simple, and the chat system is nice too!</p>
+                            <cite>Mary <span>Order Supplier for Times</span></cite>
+                        </blockquote>
+                    </div>
+
+
+                    <!-- DUPLICATE (same order as above) -->
+                    <div class="marquee-card" aria-hidden="true">
+                        <img class="marquee-logo" src="media/times-logo.png" alt="" width="272" height="104">
+                    </div>
+                    <div class="marquee-card" aria-hidden="true">
+                        <img src="media/we-premote.webp" alt="" width="600" height="800">
+                    </div>
+                    <div class="marquee-card" aria-hidden="true">
+                        <blockquote>
+                            <p>I love LogiLama!</p>
+                            <cite>Derek <span>Manager at Trader Joe's LA</span></cite>
+                        </blockquote>
+                    </div>
+                    <div class="marquee-card" aria-hidden="true">
+                        <img class="marquee-logo" src="media/traderjoes-logo.png" alt="" width="255" height="263">
+                    </div>
+                    <div class="marquee-card" aria-hidden="true">
+                        <img src="media/overview-career-paths-store.webp" alt="" width="1456" height="1388">
+                    </div>
+                    <div class="marquee-card" aria-hidden="true">
+                        <blockquote>
+                            <p>Thanks to LogiLama, placing orders is simple, and the chat system is nice too!</p>
+                            <cite>Mary <span>Order Supplier for Times</span></cite>
+                        </blockquote>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- ========== STATS ========== -->
         <section class="testimony">
             <div class="container">
-
                 <div class="row">
 
                     <div class="col-5 push-1 stat">
-                        <h1>80</h1>
-                        <h2>%</h2>
-                        <img src="media/sales-button.svg" alt="Sales Button" width="150" height="25">
-                        <p>80% of the businesses using LogiLama
-                            have seen a 30% increase in sales
-                            in the past 3 years of using us.</p>
+                        <p class="stat-number">80</p>
+                        <p class="stat-percent">%</p>
+                        <img src="media/sales-button.svg" alt="Sales up 30%" width="150" height="25">
+                        <p class="stat-text">of businesses using LogiLama have seen sales grow 30% over the past
+                            3&nbsp;years.</p>
                     </div>
 
                     <div class="col-5 stat">
-                        <h1>30</h1>
-                        <h2>%</h2>
-                        <img src="media/stock-button.svg" alt="Stock Button" width="150" height="25">
-                        <p>30% of the businesses using LogiLama
-                            have seen a 50% drop in wasted stock
-                            in the past 2 years of using us.</p>
+                        <p class="stat-number">30</p>
+                        <p class="stat-percent">%</p>
+                        <img src="media/stock-button.svg" alt="Wasted stock down 25%" width="150" height="25">
+                        <p class="stat-text">of businesses using LogiLama have cut wasted stock in half over the past
+                            2&nbsp;years.</p>
                     </div>
 
                 </div>
-
             </div>
-
-
-
-
-
-
         </section>
 
 
 
-
-
-
-
-        <section class="cta">
-
+        <!-- ========== CALL TO ACTION ========== -->
+        <section id="demo" class="cta">
             <div class="container">
-
-                <h1 class="closer">Logistics dont have to be <span class="span">hard</span>
-                    for them to be <span class="span">beneficial</span></h1>
-
-
-                <a href="#" class="button-cta alt">Request a Demo</a>
-
+                <h2>Logistics don't have to be <span class="highlight">hard</span> to be <span
+                        class="highlight">beneficial</span></h2>
+                <p class="lead">See LogiLama with your own data in a free 30-minute demo.</p>
+                <a href="#" class="button button-large">Request a demo</a>
             </div>
-
-
         </section>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
     </main>
 
 
+
+    <!-- ========== FOOTER ========== -->
     <footer class="site-footer">
 
         <div class="footer-circle"></div>
 
         <div class="footer-content">
-
             <div class="footer-row">
+
                 <a class="footer-logo-a-tag" href="index.html">
-                    <h1 class="change-logo-color">Logi<span>L</span>ama</h1>
-                    <p class="tagline">Real Time Data Real Time Communications All In One Place</p>
+                    <p class="footer-logo">Logi<span>L</span>ama</p>
+                    <p class="tagline">Real-time data and communication, all in one place.</p>
                 </a>
 
                 <nav>
                     <ul>
                         <li><a href="#overview">Overview</a></li>
                         <li><a href="#features">Features</a></li>
-                        <li><a href="#whowehelp">Who We Help</a></li>
+                        <li><a href="#whowehelp">Who we help</a></li>
                     </ul>
                 </nav>
+
             </div>
+
         </div>
 
     </footer>
 
     <!-- MAIN JS FILE -->
-    <script src="js/script.js" type="module"></script>
+    <script src="js/script.js"></script>
 
 </body>
 

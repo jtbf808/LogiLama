@@ -3,23 +3,19 @@
 /* SET INITIAL BOX SIZING TO IGNORE PADDING & BORDER WIDTH */
 * {
     box-sizing: border-box;
-
 }
 
-/* REMOVE DEFAULT WHITE SPACE IN THE BOARDERS */
+/* REMOVE DEFAULT WHITE SPACE AROUND THE PAGE */
 body {
     margin: 0;
-
 }
-
 
 /* ENABLE NATIVE SMOOTH SCROLLING */
 html {
     scroll-behavior: smooth;
-
 }
 
-/* OFFSET THE ANCHOR TARGET FOR INLINE LINKS */
+/* OFFSET THE ANCHOR TARGET SO HEADINGS DON'T HIDE UNDER THE HEADER */
 :target {
-    scroll-margin-top: 0em;
+    scroll-margin-top: 80px;
 }
