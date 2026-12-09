@@ -1,6 +1,6 @@
 .new-hero {
 
-    background-color: white;
+    background-color: #F9F9FF;
 
     text-align: center;
     /* padding: var(--unit-xlarge) var(--unit-small); */
@@ -64,6 +64,7 @@
             background-repeat: no-repeat;
             z-index: 10;
 
+                  
 
         } */
 
@@ -79,4 +80,82 @@
     width: 100vw;
     min-height: 150vw;
     margin: none;
+}
+
+
+/* CIRCULAR TEXT AND MASK */
+/* add class="circular-text-and-mask-parent" to the parent section */
+.circular-text-and-mask-parent {
+    --inside-circle-color: #F9F9FF;
+    --outside-circle-color: #C9BAFF;
+    --circle-text-color: black;
+    overflow: clip;
+    position: relative;
+    background-color: var(--inside-circle-color, white);
+
+    .circle-content {
+        text-align: center;
+        position: relative;
+        z-index: 200;
+
+        /* OPTIONAL WHITE FADE */
+        /* img {
+      box-shadow: 0 60px 30px 15px var(--inside-circle-color, white);
+    } */
+    }
+
+    .circle-wrapper {
+        aspect-ratio: 2 / 1;
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        overflow: clip;
+    }
+
+    .circle-svg-mask {
+        width: 200%;
+        max-width: 200%;
+        height: auto;
+        position: absolute;
+        bottom: 0;
+        left: -50%;
+        z-index: 300;
+    }
+
+    .circle-svg-text {
+        width: 200%;
+        max-width: 200%;
+        height: auto;
+        position: absolute;
+        bottom: 0;
+        left: -50%;
+        rotate: 0deg;
+        /* scale: 0.99; */
+        translate: 0 -.7em;
+        animation: rotate-circle-text 120s reverse linear infinite;
+        z-index: 100;
+
+        /* OPTIONAL HIDE ON MOBILE */
+        @media (width <=768px) {
+            display: none
+        }
+
+    }
+
+    .circle-text textPath {
+        fill: var(--circle-text-color, black);
+        font-size: calc(3rem - 2vw);
+        font-weight: bold;
+    }
+
+    .circle-svg-mask-blocker {
+        fill: var(--outside-circle-color, black);
+        translate: 0 1px;
+    }
+}
+
+@keyframes rotate-circle-text {
+    to {
+        rotate: 360deg;
+    }
 }

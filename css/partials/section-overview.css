@@ -10,9 +10,9 @@
         top: 40%;
         left: -25%;
         aspect-ratio: 1 / 1;
-        width: 100%;
-        background-color: white;
-        border-radius: 100%;
+        width: 145%;
+        background-color: var(--bg-light, #F9F9F9);
+        border-radius: 100% 100% 0 0;
         z-index: -1;
 
     }
@@ -34,10 +34,13 @@
         font-weight: 600;
     }
 
-    li {
+    .li.overview {
         font-weight: 300;
         font-size: 20px;
+        padding: 0;
+        padding-left: var(--unit-small);
     }
+
 
 
 

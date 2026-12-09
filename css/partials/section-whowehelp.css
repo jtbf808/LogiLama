@@ -2,6 +2,11 @@
 
 
 
+    position: relative;
+    overflow: visible;
+    padding-block-start: 450px;
+    margin-block-start: -2px;
+
     h2 {
         text-align: center;
         padding-bottom: none;
@@ -10,6 +15,31 @@
     p {
         margin: none;
     }
+
+
+
+    &::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -25%;
+        height: 563px;
+        /* aspect-ratio: 16 / 6; */
+        width: 150%;
+        /* border-radius: 0 0 100% 100%; */
+        /* border: 10px solid red; */
+        translate: 0 1px;
+        z-index: -1;
+        background-image: url('../../media/bottom-curve.svg');
+        background-size: 100%;
+        background-repeat: no-repeat;
+        background-position: center bottom;
+        background-color: var(--bg-light, #F9F9F9);
+
+
+    }
+
+
 
 
 
