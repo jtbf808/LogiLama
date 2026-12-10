@@ -1,0 +1,13 @@
+.site-header .container {
+    animation: header-slide-down 0.8s ease-out 0s backwards;
+}
+
+@keyframes header-slide-down {
+    from {
+        translate: 0 -150%;
+    }
+
+    to {
+        translate: 0 0;
+    }
+}

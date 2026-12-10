@@ -34,3 +34,12 @@
 /* UNIQUE STYLES (Extras, Flavor, etc.) */
 /* -----These add unique touches and personality to the project----- */
 @import url('partials/circles.css');
+
+
+@import url('partials/animate-header.css');
+@import url('partials/animate-hero.css');
+@import url('partials/animate-overview.css');
+@import url('partials/animate-features.css');
+@import url('partials/animate-whowehelp.css');
+@import url('partials/animate-testimony.css');
+@import url('partials/animate-calltoaction.css');

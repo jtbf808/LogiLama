@@ -21,3 +21,21 @@ navLinks.forEach((link) => {
         siteNav.setAttribute('data-navstate', 'closed');
     };
 });
+
+
+const animatedSections = document.querySelectorAll('.animate-on-scroll');
+
+const scrollObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            scrollObserver.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.25
+});
+
+animatedSections.forEach((section) => {
+    scrollObserver.observe(section);
+});

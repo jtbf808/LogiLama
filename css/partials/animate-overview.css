@@ -1,0 +1,48 @@
+.overview {
+    h2,
+    .lead,
+    h3,
+    .check-list li {
+        opacity: 0;
+    }
+}
+
+.overview.is-visible {
+    h2 {
+        animation: overview-fade-slide-down 1s ease-out 0s both;
+    }
+
+    .lead {
+        animation: overview-fade-slide-down 1s ease-out 0.3s both;
+    }
+}
+
+.overview-list.is-visible {
+    h3 {
+        animation: overview-fade-slide-down 0.5s ease-out 0s both;
+    }
+
+    .check-list li:nth-child(1) {
+        animation: overview-fade-slide-down 0.5s ease-out 0.12s both;
+    }
+
+    .check-list li:nth-child(2) {
+        animation: overview-fade-slide-down 0.5s ease-out 0.24s both;
+    }
+
+    .check-list li:nth-child(3) {
+        animation: overview-fade-slide-down 0.5s ease-out 0.36s both;
+    }
+}
+
+@keyframes overview-fade-slide-down {
+    from {
+        opacity: 0;
+        translate: 0 -40px;
+    }
+
+    to {
+        opacity: 1;
+        translate: 0 0;
+    }
+}
