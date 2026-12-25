@@ -19,36 +19,54 @@
     }
 
 
+
+
+
+
+
+
+
     /* SMALL FEATURES: a 2 x 2 grid of cards */
     .small-features {
-        row-gap: var(--unit-xlarge);
+        /* row-gap: 12em; */
+        padding-block-start: 2em;
+
+
 
         >div {
-            padding: var(--unit-large);
-            background-color: var(--color-white);
-            border-radius: var(--border-radius);
-            box-shadow: 0 10px 40px rgb(22 21 31 / 0.06);
+            /* padding: var(--unit-large); */
+            /* background-color: var(--color-white); */
+            /* background-color: rgb(242, 205, 244);
+            border-radius: var(--border-radius); */
+            /* box-shadow: 0 10px 40px rgb(22 21 31 / 0.06); */
+            padding-bottom: 6em;
         }
 
         img {
             display: block;
-            margin-inline: auto;
+            /* margin-inline: auto; */
             margin-bottom: var(--unit-medium);
             /* light purple box behind each image */
-            background-color: var(--color-purple-pale);
+            /* background-color: var(--color-purple-pale); */
             border-radius: var(--border-radius-small);
-            padding: var(--unit-small);
-            width: 100%;
+            /* padding: var(--unit-small); */
+            /* width: 100%; */
             max-height: 300px;
-            object-fit: contain;
+            /* object-fit: contain; */
+            margin-inline: -3%;
+            box-shadow: 0 10px 40px rgb(22 21 31 / 0.06);
+
         }
 
         h3 {
             margin-bottom: var(--unit-extrasmall);
+
         }
 
         p {
             margin-bottom: 0;
+            /* max-width: 400px; */
+            text-wrap: balance;
         }
     }
 }
